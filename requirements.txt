@@ -1,0 +1,22 @@
+# create a virtual environment with python -m venv venv
+# in the terminal run pip install -r requirements.txt
+
+# Web Interface
+streamlit
+
+# AI Framework
+langchain
+langchain-ollama
+langchain-community
+
+# Vector Database
+langchain-chroma
+chromadb
+
+# Document Processing
+pypdf
+docx2txt
+python-dotenv
+
+# Data Handling
+pandas
